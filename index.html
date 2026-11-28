@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="Buzora Labs helps restaurants, cafés and hotels build a stronger presence through creative storytelling, PR and digital strategy. Good places deserve good buzz.">
+  <title>Buzora Labs — Good places deserve good buzz.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#10100f;--paper:#f5f3ee;--muted:#a7a49d;--gold:#c6a66a;--line:rgba(245,243,238,.16);--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    .nav{height:86px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-size:19px;font-weight:700;letter-spacing:.18em}.brand span{display:block;color:var(--gold);font-size:9px;letter-spacing:.48em;margin-top:4px;text-align:right}
+    .navlinks{display:flex;gap:32px;align-items:center;font-size:12px;color:#d1cec7}.navlinks a:hover,.textlink:hover{color:var(--gold)}
+    .navcta{border:1px solid rgba(198,166,106,.7);padding:12px 18px;color:var(--gold);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+    .hero{min-height:680px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:54px;padding:82px 0 92px}
+    .eyebrow{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);font-weight:600}
+    h1{font-family:var(--serif);font-size:clamp(56px,7.1vw,94px);line-height:.99;letter-spacing:-.045em;font-weight:500;margin:25px 0 26px}
+    h1 em{color:var(--gold);font-weight:500}
+    .hero-copy{max-width:470px;color:#c1beb7;font-size:15px;line-height:1.9}
+    .actions{display:flex;align-items:center;gap:26px;margin-top:36px}.button{display:inline-flex;padding:16px 21px;background:var(--gold);color:#151411;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;transition:.2s}.button:hover{background:#dfc38b;transform:translateY(-2px)}
+    .textlink{font-size:12px;color:#e6e2d9;border-bottom:1px solid #77736b;padding-bottom:5px}
+    .hero-visual{position:relative;min-height:490px;background:#29251e;overflow:hidden}
+    .hero-visual img{width:100%;height:490px;object-fit:cover;display:block;opacity:.78;filter:saturate(.72)}
+    .hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(16,16,15,.7))}
+    .visual-label{position:absolute;z-index:1;bottom:25px;left:26px;font-family:var(--serif);font-size:24px;max-width:270px}
+    .visual-label small{display:block;font:10px var(--sans);letter-spacing:.2em;color:var(--gold);text-transform:uppercase;margin-bottom:10px}
+    .hero-index{position:absolute;right:-14px;top:28px;z-index:2;writing-mode:vertical-rl;font-size:9px;letter-spacing:.28em;color:var(--gold)}
+    .intro{padding:105px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:.65fr 1.35fr;gap:80px}
+    .section-tag{color:var(--gold);font-size:10px;letter-spacing:.22em;text-transform:uppercase}
+    h2{font-family:var(--serif);font-size:clamp(38px,5vw,62px);line-height:1.08;font-weight:500;letter-spacing:-.03em;margin:18px 0}
+    .intro p{font-size:17px;line-height:1.9;color:#c1beb7;max-width:690px;margin:0}
+    .services{padding:105px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:52px}
+    .section-head p{max-width:330px;color:#aaa69e;font-size:13px;line-height:1.8;margin:0 0 8px}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .service{padding:32px 28px 38px 0;min-height:260px}.service+.service{border-left:1px solid var(--line);padding-left:28px}
+    .num{color:var(--gold);font-size:10px;letter-spacing:.15em}.service h3{font-family:var(--serif);font-size:27px;font-weight:500;margin:35px 0 15px}.service p{color:#aaa69e;font-size:13px;line-height:1.85;margin:0;max-width:290px}
+    .manifesto{background:var(--paper);color:var(--ink);padding:105px 0;text-align:center}
+    .manifesto .section-tag{color:#8f713d}.manifesto h2{max-width:850px;margin:25px auto;font-size:clamp(42px,6vw,76px)}.manifesto h2 em{color:#987947}.manifesto p{max-width:550px;margin:0 auto;color:#69665f;font-size:14px;line-height:1.9}
+    .contact{padding:110px 0 100px;display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:end}
+    .contact h2{font-size:clamp(48px,6vw,78px);max-width:650px}.contact p{color:#aaa69e;font-size:14px;line-height:1.9;max-width:450px}
+    .contact-side{border-left:1px solid var(--line);padding:10px 0 10px 34px}.contact-side small{display:block;color:var(--gold);font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px}.contact-side a{font-family:var(--serif);font-size:24px}
+    footer{border-top:1px solid var(--line);padding:26px 0 32px;display:flex;justify-content:space-between;gap:20px;color:#8f8b83;font-size:10px;letter-spacing:.08em}
+    .footer-brand{color:var(--paper);font-weight:700;letter-spacing:.17em}.gold-dot{color:var(--gold)}
+    @media(max-width:800px){.nav{height:74px}.navlinks{gap:15px}.navlinks a:not(.navcta){display:none}.hero{grid-template-columns:1fr;gap:38px;padding:75px 0}.hero-visual,.hero-visual img{height:420px;min-height:420px}.intro{grid-template-columns:1fr;gap:22px;padding:75px 0}.services{padding:75px 0}.section-head{display:block}.section-head p{margin-top:20px}.service-grid{grid-template-columns:1fr}.service{min-height:0;padding:28px 0}.service+.service{border-left:0;border-top:1px solid var(--line);padding-left:0}.service h3{margin:20px 0 10px}.contact{grid-template-columns:1fr;gap:30px;padding:80px 0}.contact-side{border-left:0;border-top:1px solid var(--line);padding:25px 0 0}footer{flex-direction:column}}
+    @media(max-width:420px){.wrap{width:min(100% - 34px,1160px)}.brand{font-size:16px}.navcta{padding:10px 12px;font-size:9px}.hero-visual,.hero-visual img{height:350px;min-height:350px}.actions{gap:17px;flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#home" aria-label="Buzora Labs home">BUZORA<span>LABS</span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#services">What we do</a><a href="#approach">Our approach</a>
+      <a class="navcta" href="#contact">Let's talk ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">Hospitality · Creativity · Connection</div>
+        <h1>Good places<br>deserve good<br><em>buzz.</em></h1>
+        <p class="hero-copy">We’re building a creative PR and brand communications studio for the places people love to discover, experience and come back to.</p>
+        <div class="actions">
+          <a class="button" href="#about">Discover Buzora</a>
+          <a class="textlink" href="#services">Explore what we do ↘</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <span class="hero-index">A NEW KIND OF HOSPITALITY STORY</span>
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85" alt="Warmly lit restaurant dining room">
+        <div class="visual-label"><small>For the experience-makers</small>Every great place has a story worth telling.</div>
+      </div>
+    </section>
+
+    <section class="wrap intro" id="about">
+      <div><div class="section-tag">01 / The idea</div><h2>More than a place.<br>A feeling.</h2></div>
+      <div><p>Buzora Labs is an emerging hospitality-focused creative and PR studio. We’re interested in the character behind a restaurant, the details that make a hotel memorable, and the stories that turn a first visit into a lasting connection.</p><p style="margin-top:20px">Our point of view is simple: good hospitality deserves thoughtful storytelling and a digital presence that feels just as considered as the experience itself.</p></div>
+    </section>
+
+    <section class="wrap services" id="services">
+      <div class="section-head">
+        <div><div class="section-tag">02 / What we do</div><h2>Make the good<br>stuff known.</h2></div>
+        <p>We bring creative thinking and clear communication together to help hospitality brands show up with intention.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service"><span class="num">01 — STORY</span><h3>Brand storytelling</h3><p>Finding the point of view, personality and details that make a hospitality brand distinct — then shaping them into a story people can connect with.</p></article>
+        <article class="service"><span class="num">02 — PRESENCE</span><h3>Social &amp; digital presence</h3><p>Building a thoughtful, consistent online presence through content direction, creative concepts and platform-aware communication.</p></article>
+        <article class="service"><span class="num">03 — VISIBILITY</span><h3>PR &amp; discovery</h3><p>Helping good places earn attention through relevant storytelling, creative campaigns and meaningful connections.</p></article>
+      </div>
+    </section>
+
+    <section class="manifesto" id="approach">
+      <div class="wrap">
+        <div class="section-tag">03 / Our philosophy</div>
+        <h2>We believe the best marketing starts with <em>something worth talking about.</em></h2>
+        <p>Not noise for the sake of noise. Not trends without a point. Just thoughtful ideas, honest stories and a little more attention for places doing things well.</p>
+      </div>
+    </section>
+
+    <section class="wrap contact" id="contact">
+      <div><div class="section-tag">04 / Start a conversation</div><h2>Have a good place in mind?</h2><p>We’d love to hear about it. Follow along as Buzora Labs takes shape, or send us a message to start a conversation.</p><a class="button" href="https://www.instagram.com/buzoralabs/" target="_blank" rel="noopener">Find us on Instagram ↗</a></div>
+      <div class="contact-side"><small>Follow the journey</small><a href="https://www.instagram.com/buzoralabs/" target="_blank" rel="noopener">@buzoralabs ↗</a></div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div><span class="footer-brand">BUZORA LABS</span> <span class="gold-dot">·</span> Good places deserve good buzz.</div>
+    <div>INDEPENDENTLY CURIOUS. HOSPITALITY-FOCUSED.</div>
+    <div>© <span id="year"></span> BUZORA LABS</div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
